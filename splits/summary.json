@@ -1,0 +1,82 @@
+{
+  "split_source": "official meta/train.txt and meta/test.txt",
+  "seed": 42,
+  "val_frac": 0.2,
+  "removed": {
+    "duplicate_within_train": 14,
+    "duplicate_of_test": 6
+  },
+  "counts": {
+    "train": {
+      "caesar_salad": 599,
+      "chocolate_cake": 598,
+      "chocolate_mousse": 600,
+      "dumplings": 598,
+      "filet_mignon": 600,
+      "french_fries": 600,
+      "gyoza": 600,
+      "hamburger": 599,
+      "ice_cream": 600,
+      "pancakes": 599,
+      "pho": 598,
+      "pizza": 599,
+      "prime_rib": 596,
+      "ramen": 600,
+      "sashimi": 600,
+      "spaghetti_bolognese": 600,
+      "spaghetti_carbonara": 598,
+      "steak": 599,
+      "sushi": 600,
+      "waffles": 599
+    },
+    "val": {
+      "caesar_salad": 150,
+      "chocolate_cake": 150,
+      "chocolate_mousse": 150,
+      "dumplings": 150,
+      "filet_mignon": 150,
+      "french_fries": 150,
+      "gyoza": 150,
+      "hamburger": 150,
+      "ice_cream": 150,
+      "pancakes": 150,
+      "pho": 150,
+      "pizza": 150,
+      "prime_rib": 149,
+      "ramen": 150,
+      "sashimi": 150,
+      "spaghetti_bolognese": 150,
+      "spaghetti_carbonara": 149,
+      "steak": 150,
+      "sushi": 150,
+      "waffles": 150
+    },
+    "test": {
+      "caesar_salad": 250,
+      "chocolate_cake": 250,
+      "chocolate_mousse": 250,
+      "dumplings": 250,
+      "filet_mignon": 250,
+      "french_fries": 250,
+      "gyoza": 250,
+      "hamburger": 250,
+      "ice_cream": 250,
+      "pancakes": 250,
+      "pho": 250,
+      "pizza": 250,
+      "prime_rib": 250,
+      "ramen": 250,
+      "sashimi": 250,
+      "spaghetti_bolognese": 250,
+      "spaghetti_carbonara": 250,
+      "steak": 250,
+      "sushi": 250,
+      "waffles": 250
+    }
+  },
+  "totals": {
+    "train": 11982,
+    "val": 2998,
+    "test": 5000
+  }
+}
